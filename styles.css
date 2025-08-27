@@ -1,0 +1,118 @@
+@import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Noto+Sans+TC:wght@100..900&display=swap');
+
+
+html,body {
+    padding: 0;
+    margin: 0;
+    width: 100%;
+    height: 100%;
+    color: white;
+    font-family: "Noto Sans TC", sans-serif;
+    /* overflow-y: hidden; */
+}
+.icon-group{
+    display: flex;
+    gap: 20px;
+    margin-top: 30px;
+}
+button {
+    margin-top: 30px;
+    padding: 10px;
+    padding-inline: 20px;
+    border: none;
+    background-color: lightblue;
+
+}
+nav{
+    margin-right: 25%;
+    text-align: right;
+}
+h1, h3{
+    text-align: center;
+    padding: 0;
+    margin: 0;
+}
+
+h1{
+    font-size: 70px;
+    margin-bottom: 20px;
+}
+
+
+h3{
+    font-size: 15px;
+    letter-spacing: 5px;
+    font-weight: 400;
+}
+
+.icon {
+    border-radius: 50%;
+    border: 1px solid white;
+    padding: 5px 1px;
+    
+    font-size: 30px;
+}
+
+.bg-image{
+    background-image: url("./bg.webp");
+   height: 100%;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+}
+
+.progress-text {
+    width: 30%;
+    display: flex;
+    justify-content: space-between;
+}
+.progress-text p {
+    padding: 0;
+    margin: 0;
+    
+}
+
+.progress{
+    width: 30%;
+    height: 10px;
+    background-color: white;
+    box-shadow: 10px 10px 10px rgb(97, 97, 97);
+}
+
+
+.flex{
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.w-full{
+    width: 100%;
+}
+
+.center{
+    display: flex;
+    justify-content: center;
+}
+
+.relative{
+    position: relative;
+}
+
+.blue-progress{
+     width: 75%;
+    height: 10px;
+     background-color: lightblue;
+}
+
+hr{
+    color: rgb(186, 186, 186);
+    z-index: 4;
+    
+}
+footer{
+    color: rgb(186, 186, 186);
+    text-align: center;
+    margin-bottom: 20px;
+}
